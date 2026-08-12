@@ -1,0 +1,6 @@
+.env
+.venv/
+data/documents.json
+results/search_history.json
+__pycache__/
+*.pyc
